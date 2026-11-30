@@ -2,7 +2,7 @@
 export const contact = {
   primary: '6301248567',
   secondary: '6301248567',
-  whatsapp: '916301248567'
+  whatsapp: '919550332826'
 };
 
 export const cars = [
